@@ -69,7 +69,37 @@ No. | Components | Qty | Price | Sub-total
 
 
 
+<p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;text-align:
+justify;line-height:115%'><span style='font-size:12.0pt;line-height:115%;
+font-family:"Rockwell",serif'><o:p>&nbsp;</o:p></span></p>
+
+<!--EndFragment-->
+
+<!--StartFragment-->
+
+<p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;mso-add-space:
+auto;text-align:justify;line-height:115%'><b style='mso-bidi-font-weight:normal'><u><span
+lang=ES-CO style='font-size:12.0pt;line-height:115%;font-family:"Rockwell",serif;
+mso-ansi-language:ES-CO'>Budgetary Requirements</span></u></b><b
+style='mso-bidi-font-weight:normal'><u><span style='font-size:12.0pt;
+line-height:115%;font-family:"Rockwell",serif'><o:p></o:p></span></u></b></p>
+
+
+No. | Description | Price | Sub-total
+-- | -- | -- | --
+1 | Software   Development | 0.00 | 0.00
+2 | Hardware Development | 3284.00 | 3284.00
+3 | Shipping   and Handling Fee | 216.00 | 219.00
+4 | Maintenance   and Other Operating Expenses |   |  
+  | Transportation   Fee |   |  
+  | Internet   Fee |   |  
+  | Electricity   Fee |   |  
+  | Snacks |   |  
+  | Documentation   (Print / Photocopy) |   |  
+  |   |   |  
+  |   | Total | 3504.00
+
+
+
 <!--EndFragment-->
 </body>
-
-</html>
